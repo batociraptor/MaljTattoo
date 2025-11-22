@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="google" content="notranslate">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malj Tattoo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.bunny.net">
+    <link href="https://fonts.bunny.net/css?family=charis-sil:400,700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <nav class="navbar">
+
+    <!-- Logo -->
+    <div class="nav-left">
+      <a class="logo" href="#">
+        <img src="assets/icons/logo.png" alt="Logo">
+      </a>
+    </div>
+
+    <!-- Navigacija u sredini -->
+    <div class="nav-center">
+        <ul class="nav-links">
+            <li><a data-i18n="about" href="#about">O nama</a></li>
+            <li><a data-i18n="artists" href="#artists">Artisti</a></li>
+            <li><a data-i18n="merch" href="#merch">Merch</a></li>
+            <li><a data-i18n="contact" href="#contact">Kontakt</a></li>
+        </ul>
+    </div>
+
+    <!-- Ikone desno -->
+    <div class="nav-right">
+
+        <!-- Socijalne -->
+        <a href="https://www.instagram.com/maljtattoo?igsh=MTV5M2ZicjEyZXBlZg==" target="_blank" class="social-icon">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <!-- Jezik -->
+        <div class="language-dropdown">
+
+            <!-- Trenutni jezik -->
+            <button class="lang-btn">
+                <img id="current-lang-flag" src="assets/icons/hr.svg" alt="HR">
+            </button>
+    
+            <!-- Padajući izbornik -->
+            <div class="lang-menu">
+                <button data-lang="hr"><img src="assets/icons/hr.svg" alt="HR"></button>
+                <button data-lang="en"><img src="assets/icons/en.svg" alt="EN"></button>
+            </div>
+
+        </div>
+
+      <!-- Burger za mobilnu verziju -->
+      <div class="burger">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+
+    </div>
+  </nav>
+</header>
+
+<!-- Carousel -->
+<section class="carousel">
+
+  <div class="carousel-slide active" data-desktop="assets/images-carusel/k1.png" data-mobile="assets/images-carusel/m1.jpg"></div>
+  <div class="carousel-slide" data-desktop="assets/images-carusel/k2.jpg" data-mobile="assets/images-carusel/m2.jpg">
+    <a href="pages/tomislav.php" class="carousel-btn-t">Portfolio</a>
+  </div>
+  <div class="carousel-slide" data-desktop="assets/images-carusel/k3.jpg" data-mobile="assets/images-carusel/m3.jpg">
+    <a href="pages/ljubica.php" class="carousel-btn-lj">Portfolio</a>
+  </div>
+  <div class="carousel-slide" data-desktop="assets/images-carusel/k4.jpg" data-mobile="assets/images-carusel/m4.jpg">
+    <a href="pages/borna.php" class="carousel-btn-b">Portfolio</a>
+  </div>
+
+  <button class="carousel-arrow prev">&#10094;</button>
+  <button class="carousel-arrow next">&#10095;</button>
+
+</section>
+
+<!-- O nama -->
+<section id="about" class="about-section">
+  <div class="container">
+    <h2 data-i18n="about_title">O nama</h2>
+    <p data-i18n="about_text"></p>
+    <img src="assets/icons/df1.png" alt="Tattoo Studio" class="about-image">
+  </div>
+</section>
+
+<!-- Artisti -->
+<section id="artists" class="artists-section">
+  <h2 data-i18n="artists_title">Artisti</h2>
+  <div class="artist">
+    <div class="artist-image">
+      <img src="assets/images-artists/tomi.jpg" alt="Artist 1">
+    </div>
+    <div class="artist-info">
+      <h3>Tomislav Maljevac</h3>
+      <p data-i18n="tomislav_home"></p>
+      <a href="pages/tomislav.php" class="portfolio-btn">Portfolio</a>
+      <a href="https://www.instagram.com/tomislavmaljevac/?igsh=YzdjY3JwOWdtY3hp#" target="_blank" class="social-icon">
+        <i class="fab fa-instagram"></i>
+      </a>
+    </div>
+  </div>
+
+  <div class="artist reverse">
+    <div class="artist-image">
+      <img src="assets/images-artists/shojatica.jpg" alt="Artist 2">
+    </div>
+    <div class="artist-info">
+      <h3>Ljubica Šojat</h3>
+      <p data-i18n="ljubica_home"></p>
+      <a href="pages/ljubica.php" class="portfolio-btn">Portfolio</a>
+      <a href="https://www.instagram.com/shojatica/?igsh=YWU3cms1OG4zbmkx#" target="_blank" class="social-icon">
+        <i class="fab fa-instagram"></i>
+      </a>
+    </div>
+  </div>
+
+  <div class="artist">
+    <div class="artist-image">
+      <img src="assets/images-artists/pap.jpg" alt="Artist 3">
+    </div>
+    <div class="artist-info">
+      <h3>Borna Pap</h3>
+      <p data-i18n="borna_home"></p>
+      <a href="pages/borna.php" class="portfolio-btn">Portfolio</a>
+      <a href="https://www.instagram.com/borna_pap/?igsh=ejl0dXRsN2MxODY4#" target="_blank" class="social-icon">
+        <i class="fab fa-instagram"></i>
+      </a>
+    </div>
+  </div>
+
+  <div class="artist reverse">
+    <div class="artist-image">
+      <img src="assets/images-artists/max1.jpg" alt="Artist 4">
+    </div>
+    <div class="artist-info">
+      <h3>Max</h3>
+      <p data-i18n="max_home"></p>
+      <a href="pages/max.php" class="portfolio-btn">Portfolio</a>
+    </div>
+  </div>
+</section>
+
+<!-- MERCH sekcija -->
+<section id="merch" class="merch-section">
+  <div class="container">
+    <h2>Merch</h2>
+    <div class="merch-grid">
+
+      <!-- Proizvod 1 -->
+      <div class="merch-item" data-images='["assets/images-merch/m1.jpg","assets/images-merch/m2.png"]'>
+        <img src="assets/images-merch/m1.jpg" alt="Majica Logotip Bijela">
+        <h3 data-i18n="m1"></h3>
+        <p>15 €</p>
+      </div>
+
+      <!-- Proizvod 2 -->
+      <div class="merch-item" data-images='["assets/images-merch/d1.png","assets/images-merch/d2.png"]'>
+        <img src="assets/images-merch/d1.png" alt="Duksa Logotip Crna">
+        <h3 data-i18n="m2"></h3>
+        <p>20 €</p>
+      </div>
+
+      <!-- Proizvod 3 -->
+      <div class="merch-item" data-images='["assets/images-merch/t1.png"]'>
+        <img src="assets/images-merch/t1.png" alt="Ljubica Duksa Bijela">
+        <h3 data-i18n="m3"></h3>
+        <p>20 €</p>
+      </div>
+
+    </div>
+    <p data-i18n="merch_p">Merch je moguće kupiti isključivo u studiju. Za upite o dodatnim informacijama javite nam se putem e-maila.</p>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox">
+  <span class="lightbox-close">&times;</span>
+  <img class="lightbox-image" src="" alt="">
+  <div class="lightbox-controls">
+    <button class="lightbox-prev">&#10094;</button>
+    <button class="lightbox-next">&#10095;</button>
+  </div>
+</div>
+
+<!-- Kontakt -->
+<section id="contact" class="contact-section">
+  <h2 data-i18n="contact_title">Kontaktiraj nas</h2>
+  <form id="contact-form">
+    <input type="email" name="user_email" required data-i18n-placeholder="email_placeholder">
+    <input type="text" name="name" required data-i18n-placeholder="name_placeholder">
+    <textarea name="message" required data-i18n-placeholder="message_placeholder"></textarea>
+    <button type="submit" data-i18n="send_button">Pošalji</button>
+  </form>
+  <p id="form-status"></p>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+
+  <div class="footer-links">
+      <a href="pages/faq.html">FAQ</a>
+      <a href="pages/aftercare.html">AFTERCARE</a>
+  </div>
+
+  <div class="footer-bottom">
+    <p data-i18n="footer">  ©2025 MALJ TATTOO. Sva prava pridržana.</p>
+  </div>
+
+</footer>
+
+ 
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
