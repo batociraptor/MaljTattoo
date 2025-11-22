@@ -173,11 +173,12 @@ header {
 .carousel-btn-lj,
 .carousel-btn-b {
   position: absolute;
-  bottom: 140px;
-  transform: translateX(0);
+  bottom: 20px; 
+  left: 50%;     
+  transform: translateX(-50%); 
   display: inline-block;
-  padding: 0.8rem 2rem;
-  background: transparent;
+  padding: 0.8rem 2rem; 
+  background: black;
   color: #fff;
   font-size: 1.6rem;
   border: 2px solid #fff;
@@ -187,18 +188,17 @@ header {
   transition: all 0.3s ease;
   font-family: var(--font-main);
   z-index: 5;
+  width: 200px; 
+  text-align: center; 
 }
 
-.carousel-btn-t { left: 12%; }
+.carousel-btn-t,
 .carousel-btn-lj,
-.carousel-btn-b { right: 12%; }
-
-.carousel-btn-t:hover,
-.carousel-btn-lj:hover,
-.carousel-btn-b:hover {
-  background: #fff;
-  color: #000;
+.carousel-btn-b {
+  left: 50%;
+  transform: translateX(-50%);
 }
+
 
 /* Section & Footer */
 section, footer { position: relative; z-index: 10; }
